@@ -1,0 +1,29 @@
+Adraxz - a glassy Spotify player for Windows
+==========================================
+https://github.com/Adraxzz/Adraxz-music
+
+Before you start
+- Playing music needs Spotify Premium. Free accounts can browse only.
+- Windows 10 or 11, 64-bit. The see-through glass look needs Windows 11.
+- Adraxz is not made by or connected to Spotify.
+
+Start Adraxz
+1. Unzip this folder somewhere you keep programs, for example Documents.
+   Not inside Program Files: Adraxz updates itself and needs to write there.
+   Keep all files together; Adraxz.exe needs the _internal folder next to it.
+2. Double-click Adraxz.exe.
+   Windows may say "Windows protected your PC" because Adraxz isn't signed.
+   Click "More info", then "Run anyway".
+3. Click "Connect Spotify". Adraxz shows how to make your own free
+   Spotify developer app (about two minutes, once) and asks for its
+   Client ID. Then log in with Spotify and click Agree.
+4. Press play. Music plays in Adraxz itself, no Spotify app needed.
+   It shows up in Spotify as a device called "Adraxz".
+
+Updates
+Adraxz tells you when a new version is out. Open Settings (the gear),
+About, and click Update. It downloads only what changed and restarts.
+
+Tip: right-click Adraxz.exe > Send to > Desktop (create shortcut).
+
+Your login and settings stay on your own PC (in %LOCALAPPDATA%\MonoPlayer).

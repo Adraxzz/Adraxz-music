@@ -1,0 +1,27 @@
+# Whitelist: only these files go to the public repository. Everything else
+# (your Client ID in packaging/adraxz-config.json, zips, builds, the update
+# folder) stays on this PC.
+*
+!.gitignore
+!.gitattributes
+!LICENSE
+!README.md
+!app.py
+!launcher.py
+!build.py
+!docs/
+!docs/*.png
+!ui/
+!ui/app.js
+!ui/art.js
+!ui/index.html
+!ui/style.css
+!ui/widget.html
+!ui/widget.css
+!ui/widget.js
+!ui/mark.png
+!ui/icon.ico
+!packaging/
+!packaging/adraxz.ico
+!packaging/public/
+!packaging/public/READ ME FIRST.txt
