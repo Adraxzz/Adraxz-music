@@ -13,7 +13,7 @@
 - **Plays music by itself.** Adraxz runs Spotify's official Web Playback SDK inside its own window. It shows up in Spotify as a device called "Adraxz", so you can also control it from your phone.
 - **Glass look.** On Windows 11 the window is see-through, with your wallpaper blurred behind it.
 - **Your library.** Playlists, saved albums, liked songs and search. The song that's playing is marked in every list.
-- **Now Playing view.** A big cover with the song's colours in the background.
+- **Now Playing view with lyrics.** The cover on the left and the song's words on the right, lighting up line by line as they're sung. Click a line to jump there.
 - **Mini player.** A small strip that stays on top of other windows and can be dragged anywhere.
 - **Discord status.** Optionally shows "Listening to Adraxz" with the song and cover on your Discord profile.
 - **Updates itself.** Settings → About → Update downloads only the files that changed, usually around 100 KB.
@@ -41,6 +41,7 @@ Adraxz has no servers and collects nothing. It talks to:
 
 - **Spotify**, for logging in, your library and playback. Your login is saved on your PC in `%LOCALAPPDATA%\MonoPlayer`, and the backup copy is encrypted for your Windows account.
 - **GitHub**, to check for updates. It only downloads files from this project's update repository.
+- **LRCLIB** (lrclib.net), a free, open lyrics library, for the lyrics in Now Playing. Only the song's title, artist, album and length are sent. You can turn lyrics off in Settings.
 - **Discord**, only if you turn on Discord status. This goes through the Discord app on your own PC.
 
 ## Build it yourself
