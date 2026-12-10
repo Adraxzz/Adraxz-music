@@ -17,7 +17,7 @@
 - **Mini player.** A small strip that stays on top of other windows and can be dragged anywhere.
 - **Discord status.** Optionally shows "Listening to Adraxz" with the song and cover on your Discord profile.
 - **Updates itself.** Settings → About → Update downloads only the files that changed, usually around 100 KB.
-- **Light.** It uses Edge WebView2, which is already part of Windows, not a bundled browser.
+- **Light.** It uses Edge WebView2, which is already part of Windows, not a bundled browser, and is tuned to use as little memory as it can: about 270 MB while playing, less while minimized.
 
 | Now Playing | Mini player |
 | --- | --- |
