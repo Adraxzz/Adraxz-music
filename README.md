@@ -14,6 +14,7 @@
 - **Glass look.** On Windows 11 the window is see-through, with your wallpaper blurred behind it.
 - **Your library.** Playlists, saved albums, liked songs and search. The song that's playing is marked in every list.
 - **Now Playing view with lyrics.** The cover on the left and the song's words on the right, lighting up line by line as they're sung. Click a line to jump there.
+- **Media keys.** The ⏯ ⏭ ⏮ keys on your keyboard or headphones control Adraxz, even from other windows, and Windows' media popup shows the song, artist and cover.
 - **Mini player.** A small strip that stays on top of other windows and can be dragged anywhere.
 - **Discord status.** Optionally shows "Listening to Adraxz" with the song and cover on your Discord profile.
 - **Updates itself.** Settings → About → Update downloads only the files that changed, usually around 100 KB.
