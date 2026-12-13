@@ -2,7 +2,7 @@
 
 <h1 align="center">Adraxz</h1>
 
-<p align="center">A small, glassy Spotify player for Windows. It plays music by itself, with no Spotify app needed.</p>
+<p align="center">An immersive Spotify player for Windows. The cover of the song you're playing becomes the whole room. It plays music by itself, with no Spotify app needed.</p>
 
 <p align="center"><a href="../../releases/latest"><b>Download the latest version</b></a></p>
 
@@ -11,14 +11,19 @@
 ## Features
 
 - **Plays music by itself.** Adraxz runs Spotify's official Web Playback SDK inside its own window. It shows up in Spotify as a device called "Adraxz", so you can also control it from your phone.
+- **Living artwork.** The playing cover fills the window: its colours tint everything and glow through the background. Each new song eases in with its own colours.
+- **Signature transitions.** When the album changes, the new cover grows out of the player and becomes the background. Open an album and its cover grows out of the card you clicked.
+- **Cinematic mode.** Press C or click the cover: the window turns into the cover, a visualizer and the song's words, with light that pulses with the music and dust floating in it. Lyrics light up line by line; click a line to jump there.
+- **Home and Made For You.** "Good evening" with what you played recently, and Adraxz's own mixes from your listening: On Repeat, Time Capsule, Forgotten Favourites, your top artist's mix and the DJ.
+- **Explore.** More from the artist you're playing, your top artists, every artist's full discography from search, and forgotten favourites: songs you saved years ago and haven't played lately.
+- **Make it yours.** Themes (Living colours from the cover, Mono black and white, or your own colour), the background (the artwork, plain glass, or a picture of your own), the cinematic visualizer (bars, mirror, wave or off), how albums are laid out, and how much it animates.
 - **Glass look.** On Windows 11 the window is see-through, with your wallpaper blurred behind it.
-- **Your library.** Playlists, saved albums, liked songs and search. The song that's playing is marked in every list.
-- **Now Playing view with lyrics.** The cover on the left and the song's words on the right, lighting up line by line as they're sung. Click a line to jump there.
+- **Your library.** Your playlists in the sidebar, plus saved albums, liked songs and search. The song that's playing is marked in every list.
 - **DJ.** A mix of your own music in short sets (on repeat lately, an artist spotlight, a year to go back to, songs you haven't played in a while, all-time favourites), with a voice that introduces each set while the music gets quieter. Click the DJ button to switch it up. The voice is Windows' own, so it works offline. This is Adraxz's own DJ: Spotify's DJ isn't available to other apps.
 - **Mini player.** A small strip that stays on top of other windows and can be dragged anywhere.
 - **Discord status.** Optionally shows "Listening to Adraxz" with the song and cover on your Discord profile.
 - **Updates itself.** Settings → About → Update downloads only the files that changed, usually around 100 KB.
-- **Light.** It uses Edge WebView2, which is already part of Windows, not a bundled browser, and is tuned to use as little memory as it can: about 270 MB while playing, less while minimized.
+- **Light.** It uses Edge WebView2, which is already part of Windows, not a bundled browser, and is tuned to use as little memory as it can: about 280 MB while playing, less while minimized. Outside cinematic mode nothing in the window moves on its own, so it barely uses the CPU while you do other things. The visualizer and the light are drawn, not measured: Spotify doesn't give apps the audio.
 
 | Now Playing | Mini player |
 | --- | --- |
