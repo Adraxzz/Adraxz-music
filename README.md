@@ -11,10 +11,12 @@
 ## Features
 
 - **Plays music by itself.** Adraxz runs Spotify's official Web Playback SDK inside its own window. It shows up in Spotify as a device called "Adraxz", so you can also control it from your phone.
-- **Living artwork.** The playing cover fills the window: its colours tint everything and glow through the background. Each new song eases in with its own colours.
+- **Living artwork.** The playing cover fills the window: its colours glow through the background. Each new song eases in with its own colours.
 - **Signature transitions.** When the album changes, the new cover grows out of the player and becomes the background. Open an album and its cover grows out of the card you clicked.
 - **Cinematic mode.** Press C or click the cover: the window turns into the cover, a visualizer and the song's words, with light that pulses with the music and dust floating in it. Lyrics light up line by line; click a line to jump there.
 - **Home and Made For You.** "Good evening" with what you played recently, and Adraxz's own mixes from your listening: On Repeat, Time Capsule, Forgotten Favourites, your top artist's mix and the DJ.
+- **Smart Shuffle.** Click shuffle twice: after every few songs of your playlist comes a recommended one, picked from its artists and genres and from what you listen to. Recommendations are labelled in the queue, can be removed, and are never added to the playlist. Spotify's own recommendations and mood data aren't open to other apps, so Adraxz makes its own picks.
+- **Weekly Diagnosis.** Every Monday, a report of your last week: listening time, top songs, artists, album and genre, new artists, a day-by-day graph and what changed since the week before. Save the week's songs as a playlist with one click. It only uses plays that really happened, and says when something is estimated or missing.
 - **Explore.** More from the artist you're playing, your top artists, every artist's full discography from search, and forgotten favourites: songs you saved years ago and haven't played lately.
 - **Make it yours.** Themes (Living colours from the cover, Mono black and white, or your own colour), the background (the artwork, plain glass, or a picture of your own), the cinematic visualizer (bars, mirror, wave or off), how albums are laid out, and how much it animates.
 - **Glass look.** On Windows 11 the window is see-through, with your wallpaper blurred behind it.
@@ -43,7 +45,7 @@ You need Windows 10 or 11 (64-bit) and **Spotify Premium**. Spotify only lets Pr
 
 ## Privacy
 
-Adraxz has no servers and collects nothing. It talks to:
+Adraxz has no servers and collects nothing. Your listening history and weekly reports are kept only on your PC, in `%LOCALAPPDATA%\MonoPlayer\listening`; delete that folder to erase them. Adraxz talks to:
 
 - **Spotify**, for logging in, your library and playback. Your login is saved on your PC in `%LOCALAPPDATA%\MonoPlayer`, and the backup copy is encrypted for your Windows account.
 - **GitHub**, to check for updates. It only downloads files from this project's update repository.
@@ -61,7 +63,7 @@ python app.py
 
 `python app.py` opens Adraxz in demo mode with sample music. `python build.py "what changed"` builds `Adraxz.exe` with PyInstaller and prepares the update files and the zips.
 
-- `app.py`: the window, the glass, the local login server, the mini player, Discord status and updates.
+- `app.py`: the window, the glass, the local login server, the mini player, Discord status, the listening history and updates.
 - `launcher.py`: what `Adraxz.exe` runs. It loads `app.py`, which ships next to it, so updates stay small.
 - `ui/`: the interface (HTML, CSS and JavaScript), including the Spotify login (PKCE, no secret) and playback.
 
